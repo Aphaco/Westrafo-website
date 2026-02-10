@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Products | WESTRAFO</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Core CSS -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/products.css">
+
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="icon" href="./images/WT-favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="./images/WT-favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/WT-favicon-32x32.png">
+</head>
+
+<body>
+
+       <header id="main-header">
+        <div class="container">
+            <a href="index.html" class="logo">
+              <img src="./images/WESTRAFO LOGO.jpeg" alt="Westrafo Logo">
+            </a>
+          </div>
+            <nav id="main-nav">
+                <ul>
+                    <li><a href="index.html" ><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="products.html" class="active"><i class="fas fa-cogs"></i> Products</a></li>
+                    <li><a href="about.html"><i class="fas fa-users"></i> About</a></li>
+                    <li><a href="projects.html"><i class="fas fa-industry"></i>Services</a></li>
+                    
+                    <li><a href="contact.html" ><i class="fas fa-phone"></i> Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <div class="menu-toggle" id="menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+<main>
+
+<!-- HERO -->
+<section class="products-hero">
+  <div class="hero-overlay"></div>
+  <div class="container hero-content">
+    <span class="hero-tag">OUR TRANSFORMER SOLUTIONS</span>
+    <h1>Engineered Power for Every Application</h1>
+    <p>
+      Precision-built transformers delivering safety, efficiency,
+      and reliability across industrial, utility, and renewable sectors.
+    </p>
+
+    <div class="hero-actions">
+      <a href="#products" class="btn primary">Browse Products</a>
+      <a href="testing-capacity.html" class="btn outline"> View Our Testing Process</a>
+    </div>
+  </div>
+</section>
+
+<!-- FILTER -->
+<section class="products-filter">
+  <div class="container">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="power">Power</button>
+    <button class="filter-btn" data-filter="oil">Oil Immersed</button>
+    <button class="filter-btn" data-filter="green">Green Energy</button>
+    <button class="filter-btn" data-filter="earthing">Earthing</button>
+    <button class="filter-btn" data-filter="custom">Custom</button>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products-section" id="products">
+  <div class="container products-grid">
+
+    <article class="product-card" data-category="power">
+        <div class="product-image">
+          <img src="./images/PowerGen.png" alt="Power Transformer">
+      
+          <!-- HOVER OVERLAY -->
+          <div class="image-overlay">
+            <h4>Power Transformer</h4>
+            <span>Up to 500 MVA</span>
+            <span>33kV – 765kV</span>
+          </div>
+        </div>
+      
+        <div class="product-content">
+          <h3>Power Transformers</h3>
+          <p>High-voltage transformers for grid and transmission systems.</p>
+      
+          <ul>
+            <li>Up to 500 MVA</li>
+            <li>IEC / IEEE compliant</li>
+            <li>Utility & industrial use</li>
+          </ul>
+      
+          <a href="contact.html" class="btn small">Request Quote</a>
+        </div>
+      </article>
+      
+
+    <article class="product-card" data-category="oil">
+      <div class="product-image"><img src="./images/Oil trans.png" alt=""></div>
+      <div class="product-content">
+        <h3>Oil Immersed Transformers</h3>
+        <p>Efficient cooling and long-term industrial performance.</p>
+        <ul>
+          <li>ONAN / ONAF</li>
+          <li>Low maintenance</li>
+        </ul>
+        <a href="contact.html" class="btn small">Request Quote</a>
+      </div>
+    </article>
+
+    <article class="product-card" data-category="green">
+        <div class="product-image"><img src="./images/GREenergy.png" alt=""></div>
+      <div class="product-content">
+        <h3>Green Energy Transformers</h3>
+        <p>Optimized for solar, wind and renewable integration.</p>
+        <ul>
+          <li>High efficiency cores</li>
+          <li>Eco-friendly materials</li>
+        </ul>
+        <a href="contact.html" class="btn small">Request Quote</a>
+      </div>
+    </article>
+
+    <article class="product-card" data-category="earthing">
+      <div class="product-image"><img src="./images/earthing.png" alt=""></div>
+      <div class="product-content">
+        <h3>Earthing Transformers</h3>
+        <p>Grounding and fault protection for industrial safety.</p>
+        <ul>
+          <li>IEC 60076</li>
+          <li>Neutral grounding</li>
+        </ul>
+        <a href="contact.html" class="btn small">Request Quote</a>
+      </div>
+    </article>
+
+    <article class="product-card" data-category="custom">
+        <div class="product-image"><img src="./images/Updat.png" alt=""></div>
+      <div class="product-content">
+        <h3>Custom Transformers</h3>
+        <p>Tailor-made solutions for unique specifications.</p>
+        <ul>
+          <li>Marine & mobile</li>
+          <li>Extreme climates</li>
+        </ul>
+        <a href="contact.html" class="btn small">Start Design</a>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+</main>
+
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col footer-about">
+               
+                <div class="footer-logo">
+                    <span class="logo-main">WES<span class="logo-t">T</span>RAFO</span>
+                    <span class="logo-sub">Engineering</span>
+                </div>
+                
+                <p>Global leader in transformer technology since 1995. Powering industries with innovation, reliability, and excellence.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+              
+            <!-- Rest of your footer stays exactly the same -->
+            <div class="footer-col">
+                <h4>Products</h4>
+                <ul>
+                    <li><a href="#">Power Distribution</a></li>
+                    <li><a href="#">Industrial Transformers</a></li>
+                    <li><a href="#">Renewable Energy</a></li>
+                    <li><a href="#">Custom Solutions</a></li>
+                    <li><a href="#">Spare Parts</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="#">Installation</a></li>
+                    <li><a href="#">Maintenance</a></li>
+                    <li><a href="#">Emergency Repair</a></li>
+                    <li><a href="#">Testing & Commissioning</a></li>
+                    <li><a href="#">Training</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <div class="contact-info">
+                    <p><i class="fas fa-map-marker-alt"></i> Prampram, Central University College area,G/A Region</p>
+                    <p><i class="fas fa-phone"></i> +233 53 270 6104</p>
+                    <p><i class="fas fa-envelope"></i> info@westrafo.com</p>
+                    <p><i class="fas fa-clock"></i> 24/7 Support Available</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 WESTRAFO Technologies. All Rights Reserved.</p>
+        </div>
+    </div>
+</footer>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const menuToggle = document.getElementById('menu-toggle');
+        const nav = document.querySelector('nav'); // This targets your <nav> element
+        
+        if (menuToggle && nav) {
+            // Toggle menu when hamburger is clicked
+            menuToggle.addEventListener('click', function() {
+                // Toggle active class on hamburger for animation
+                this.classList.toggle('active');
+                
+                // Toggle show class on navigation menu
+                nav.classList.toggle('show');
+                
+                // Prevent body scroll when menu is open (optional)
+                if (nav.classList.contains('show')) {
+                    document.body.style.overflow = 'hidden';
+                } else {
+                    document.body.style.overflow = '';
+                }
+            });
+            
+            // Close menu when clicking outside (optional)
+            document.addEventListener('click', function(event) {
+                if (nav.classList.contains('show') && 
+                    !nav.contains(event.target) && 
+                    !menuToggle.contains(event.target)) {
+                    menuToggle.classList.remove('active');
+                    nav.classList.remove('show');
+                    document.body.style.overflow = '';
+                }
+            });
+            
+            // Close menu when clicking on a nav link (optional)
+            const navLinks = nav.querySelectorAll('a');
+            navLinks.forEach(link => {
+                link.addEventListener('click', function() {
+                    menuToggle.classList.remove('active');
+                    nav.classList.remove('show');
+                    document.body.style.overflow = '';
+                });
+            });
+            
+            // Close menu with Escape key (optional)
+            document.addEventListener('keydown', function(event) {
+                if (event.key === 'Escape' && nav.classList.contains('show')) {
+                    menuToggle.classList.remove('active');
+                    nav.classList.remove('show');
+                    document.body.style.overflow = '';
+                }
+            });
+        }
+    });
+    </script>
+<script src="js/product.js"></script>
+</body>
+</html>
